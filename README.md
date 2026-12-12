@@ -1,6 +1,6 @@
 # Adi PrintDeck User Manual
 
-The full user manual for Adi PrintDeck 3.0.0, with pictures, in Taglish.
+The full user manual for Adi PrintDeck 3.0.0 and 3.0.1, with pictures, in Taglish.
 
 **Download:** go to [Releases](../../releases/latest) and get `AdiPrintDeck-User-Manual.pdf`.
 
